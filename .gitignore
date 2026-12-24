@@ -1,0 +1,22 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE / Editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Build / Output
+bin/
+out/
+target/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
